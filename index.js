@@ -6,7 +6,7 @@ const db = require('./models');
 app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
 
-
+//routes
 app.post('/buku', async (req, res) => {
   try {
     const buku = await db.buku.create(req.body);
