@@ -57,7 +57,7 @@ app.delete('/buku/:id', async (req, res) => {
   }
 });
 
-
+//server & database
 db.sequelize.sync()
   .then(() => {
     app.listen(port, () => {
